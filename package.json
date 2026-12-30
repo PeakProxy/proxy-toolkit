@@ -1,0 +1,16 @@
+{
+  "name": "@peakproxy/proxy-toolkit",
+  "version": "1.0.0",
+  "description": "Offline proxy configuration converter, validator, encoder, session builder and code generator.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "test": "node --test"
+  }
+}
